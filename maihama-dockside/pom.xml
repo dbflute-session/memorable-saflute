@@ -18,7 +18,7 @@
 
     <properties>
         <tomcat.version>8.0.21</tomcat.version> <!-- as tomcat-boot dependency -->
-        <eclipse.jdt.version>3.26.0</eclipse.jdt.version> <!-- as java8 -->
+        <eclipse.jdt.version>3.33.0</eclipse.jdt.version> <!-- as #java17 -->
     </properties>
 
 	<licenses>
