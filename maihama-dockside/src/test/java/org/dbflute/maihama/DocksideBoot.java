@@ -59,4 +59,9 @@ public class DocksideBoot {
      // TomcatBoot-0.3.2 / Tomcat-8.0.21
      (JSP works but cannot use swagger because useMetaInfoResourceDetect() is unsupported)
      */
+
+    /* (2026/12/15)
+     // TomcatBoot-0.3.2 / Tomcat-8.0.21
+     o needs ecj, tomcat-el, jasper-el for new (current) environment
+     */
 }
