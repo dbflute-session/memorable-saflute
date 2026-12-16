@@ -17,7 +17,7 @@
 	<inceptionYear>2014</inceptionYear>
 
     <properties>
-        <tomcat.version>8.0.21</tomcat.version> <!-- as tomcat-boot dependency -->
+        <tomcat.version>9.0.115</tomcat.version> <!-- as tomcat-boot dependency -->
         <eclipse.jdt.version>3.33.0</eclipse.jdt.version> <!-- as #java17 -->
     </properties>
 
@@ -129,30 +129,13 @@
 			<scope>test</scope> <!-- embedded is only for local test in this project -->
 		</dependency>
 
-		<!-- to show JSP, for new (current) environment (2026/12/15) -->
+        <!-- to show JSP, for new (current) environment (2026/12/15) -->
+        <!-- using Tomcat9, it needs to set JasperInitializer on your boot (2026/12/16) -->
 		<dependency> <!-- for jsp -->
 			<groupId>org.apache.tomcat</groupId>
 			<artifactId>tomcat-jasper</artifactId>
 			<version>${tomcat.version}</version>
 			<scope>test</scope> <!-- same as TomcatBoot -->
 		</dependency>
-        <dependency> <!-- needed as jsp compiler -->
-            <groupId>org.eclipse.jdt</groupId>
-            <artifactId>ecj</artifactId>
-            <version>${eclipse.jdt.version}</version> <!-- as java8 -->
-			<scope>test</scope>
-        </dependency>
-        <dependency> <!-- needed for jsp expression -->
-            <groupId>org.apache.tomcat</groupId>
-            <artifactId>tomcat-el-api</artifactId> <!-- javax.el interface -->
-            <version>${tomcat.version}</version>
-			<scope>test</scope>
-        </dependency>
-        <dependency> <!-- me too -->
-            <groupId>org.apache.tomcat</groupId>
-            <artifactId>tomcat-jasper-el</artifactId> <!-- javax.el implementation -->
-            <version>${tomcat.version}</version>
-			<scope>test</scope>
-        </dependency>
 	</dependencies>
 </project>
