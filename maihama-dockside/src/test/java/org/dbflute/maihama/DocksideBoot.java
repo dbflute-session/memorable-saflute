@@ -27,10 +27,9 @@ public class DocksideBoot {
 
     public static void main(String[] args) {
         TomcatBoot boot = new TomcatBoot(8088, "/dockside");
-        // #for_now jflute JSP failure on latest Tomcat so it uses old version now (2023/11/01)
-        //boot.useMetaInfoResourceDetect().useWebFragmentsDetect(jarName -> {
-        //    return jarName.contains("swagger-ui");
-        //});
+        boot.useMetaInfoResourceDetect().useWebFragmentsDetect(jarName -> {
+            return jarName.contains("swagger-ui");
+        });
         boot.asYouLikeIt(resource -> {
             setupJasperInitializer(resource);
         });
