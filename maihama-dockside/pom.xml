@@ -129,7 +129,8 @@
 			<scope>test</scope> <!-- embedded is only for local test in this project -->
 		</dependency>
 
-		<!-- to show JSP, for new (current) environment (2026/12/15) -->
+        <!-- to show JSP, for new (current) environment (2026/12/15) -->
+        <!-- using Tomcat9, it needs to set JasperInitializer on your boot (2026/12/16) -->
 		<dependency> <!-- for jsp -->
 			<groupId>org.apache.tomcat</groupId>
 			<artifactId>tomcat-jasper</artifactId>
